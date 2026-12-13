@@ -38,3 +38,11 @@ footer { margin-block: 3rem; padding-top: 1rem; border-top: 1px solid #b3cac1; }
   .vault p { max-width: 100%; }
   nav { gap: .8rem; }
 }
+.key-guide { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .8rem; margin: 1rem 0 1.6rem; align-items: start; }
+.key-guide details { border: 1px solid #bccfc4; background: #f6f6ed; border-radius: 1rem; padding: .45rem 1rem; color: #133630; }
+.key-guide details[open] { background: #113b34; border-color: #113b34; color: #ecfff7; }
+.key-guide summary { cursor: pointer; font-weight: 700; padding-block: .65rem; }
+.key-guide p { font-size: .95rem; line-height: 1.55; color: inherit; margin: .4rem 0; }
+.key-guide code { background: #062925; color: #9be9ce; overflow-wrap: anywhere; }
+.key-guide a { display: inline-flex; align-items: center; min-height: 44px; color: #ffce92; font-weight: 650; }
+@media (max-width: 800px) { .key-guide { grid-template-columns: 1fr; gap: .5rem; } }

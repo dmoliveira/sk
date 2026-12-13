@@ -10,6 +10,24 @@ title: sk · Local secrets on macOS
   <a href="{{ '/specs/cli-contract.html' | relative_url }}">CLI reference</a>
 </section>
 
+<section class="key-guide" aria-label="Choose a starting task">
+  <details name="task" open>
+    <summary>First time on this Mac</summary>
+    <p>Install with Homebrew, then run <code>sk selfcheck</code> to verify the setup before adding your first key.</p>
+    <a href="#start-in-60-seconds">Installation steps ↓</a>
+  </details>
+  <details name="task">
+    <summary>Review stored keys</summary>
+    <p>Use <code>sk list --keys</code> to check the names in your inventory without printing their values.</p>
+    <a href="{{ '/specs/cli-contract.html' | relative_url }}">Read the command reference ↗</a>
+  </details>
+  <details name="task">
+    <summary>Work with an agent</summary>
+    <p>Give the agent a key name and describe its purpose. Keep values out of prompts, terminal transcripts and logs.</p>
+    <a href="{{ '/agent-security-checklist.html' | relative_url }}">Open the checklist ↗</a>
+  </details>
+</section>
+
 [Latest release](https://github.com/dmoliveira/sk/releases/latest) ·
 [Project wiki](https://github.com/dmoliveira/sk/wiki) ·
 [Support](#support)
