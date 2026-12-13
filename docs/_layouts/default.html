@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ page.title | default: site.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/assets/manual.css' | relative_url }}">
+  </head>
+  <body>
+    <header>
+      <a href="{{ '/' | relative_url }}" class="brand">sk<span> / docs</span></a>
+      <nav aria-label="Documentation">
+        <a href="{{ '/security-for-ai-agents.html' | relative_url }}">Security</a>
+        <a href="{{ '/specs/cli-contract.html' | relative_url }}">CLI</a>
+        <a href="https://github.com/dmoliveira/sk">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>{{ content }}</main>
+    <footer><a href="{{ '/' | relative_url }}">All guides</a> · <a href="#top">Back to top ↑</a></footer>
+  </body>
+</html>

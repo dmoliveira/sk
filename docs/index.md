@@ -1,13 +1,18 @@
-# sk Docs Hub 🔐
+---
+title: sk · Local secrets on macOS
+---
 
-![sk Hero](./assets/hero-banner.svg)
+<section class="vault">
+  <small>macOS Keychain · Rust CLI</small>
+  <h1>Keep secrets<br>on your Mac.</h1>
+  <p>Use <code>sk</code> to store, fetch and rotate credentials for your terminal, applications and local agents.</p>
+  <a class="primary" href="#start-in-60-seconds">Get started ↓</a>
+  <a href="{{ '/specs/cli-contract.html' | relative_url }}">CLI reference</a>
+</section>
 
-Welcome to the `sk` docs site: a fast path to secure local secret handling for
-AI agents, ML workflows, and software teams.
-
-[![Latest Release](https://img.shields.io/github/v/release/dmoliveira/sk?label=latest)](https://github.com/dmoliveira/sk/releases/latest)
-[![Project Wiki](https://img.shields.io/badge/wiki-open-22c55e)](https://github.com/dmoliveira/sk/wiki)
-[![Support](https://img.shields.io/badge/support-stripe-635bff?logo=stripe&logoColor=white)](https://buy.stripe.com/8x200i8bSgVe3Vl3g8bfO00)
+[Latest release](https://github.com/dmoliveira/sk/releases/latest) ·
+[Project wiki](https://github.com/dmoliveira/sk/wiki) ·
+[Support](#support)
 
 ## Start in 60 Seconds
 
@@ -32,8 +37,8 @@ AI agents, ML workflows, and software teams.
 
 - [CLI contract](./specs/cli-contract.md)
 - [Release dashboard](./release.md)
-- [Release checklist](../RELEASE.md)
-- [Changelog](../CHANGELOG.md)
+- [Release checklist](https://github.com/dmoliveira/sk/blob/main/RELEASE.md)
+- [Changelog](https://github.com/dmoliveira/sk/blob/main/CHANGELOG.md)
 - [Support page](./support-the-project.md)
 - [Pages plan](./plan/github-pages-site-map.md)
 
@@ -45,7 +50,7 @@ make release-snippet TAG=v0.2.1
 ./scripts/smoke.sh
 ```
 
-## Support sk 💛
+## Support
 
 - Stripe: [Support sk](https://buy.stripe.com/8x200i8bSgVe3Vl3g8bfO00)
 - GitHub Sponsors: [@dmoliveira](https://github.com/sponsors/dmoliveira)

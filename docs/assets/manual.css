@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+body { background: #f5f5ed; color: #142d2a; font: 1rem/1.65 system-ui, sans-serif; margin: auto; width: min(1024px, 92%); }
+header, nav { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; }
+header { justify-content: space-between; gap: .5rem; padding-block: 1.15rem; }
+a { color: #066558; font-weight: 650; text-underline-offset: .22em; }
+a:hover { color: #923817; }
+header a { text-decoration: none; }
+header a:hover { text-decoration: underline; }
+.brand { font: 700 1.5rem ui-monospace, monospace; }
+.brand span { color: #566962; font-size: .95rem; }
+.vault {
+  color: white; padding: clamp(1.4rem, 4vw, 3.25rem); border-radius: 1.4rem;
+  background: linear-gradient(90deg, #062925 25%, #062925b8 51%, transparent 85%), url("sk.webp") center / cover;
+}
+.vault small { font-weight: 700; letter-spacing: .12em; color: #ffda9f; text-transform: uppercase; }
+.vault h1 { margin: .35em 0; font-size: clamp(2.5rem, 5.8vw, 4.7rem); letter-spacing: -.055em; line-height: .98; }
+.vault p { max-width: min(42ch, 55%); font-size: 1.08rem; }
+.vault a { color: white; display: inline-block; padding-block: .8rem; }
+.vault .primary { background: #ffda9f; color: #123e35; text-decoration: none; margin-right: 1rem; padding-inline: 1.2rem; border-radius: .6rem; }
+main { overflow-wrap: anywhere; }
+main:not(:has(.vault)) { max-width: 78ch; margin-inline: auto; }
+h2 { margin-top: 2rem; line-height: 1.2; letter-spacing: -.03em; }
+li { margin-block: .65rem; }
+.vault ~ ol { background: white; border: 1px solid #d5ded5; padding: .85rem 1.3rem .85rem 3rem; border-radius: 1rem; }
+.vault ~ ol li { padding: .5rem; }
+.vault ~ ol li::marker { font: bold 1rem monospace; color: #096557; }
+.vault ~ ul { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); padding: 0; list-style: none; gap: .7rem; }
+.vault ~ ul li { border: 1px solid #d5ded5; border-radius: .7rem; background: white; margin: 0; padding: .85rem 1rem; }
+pre, table { display: block; overflow-x: auto; max-width: 100%; }
+code { font-size: .92rem; }
+pre { background: #102e29; color: #cbf5de; padding: 1.2rem; border-radius: .9rem; }
+img { max-width: 100%; }
+td, th { padding: .6rem; border-bottom: 1px solid #cbd8cf; }
+footer { margin-block: 3rem; padding-top: 1rem; border-top: 1px solid #b3cac1; }
+:focus-visible { outline: 3px solid #de8c38; outline-offset: 4px; }
+@media (max-width: 660px) {
+  .vault { padding-top: 36vw; background: linear-gradient(transparent, #062925 38vw), url("sk.webp") center -5vw / 100% auto no-repeat, #062925; }
+  .vault p { max-width: 100%; }
+  nav { gap: .8rem; }
+}
